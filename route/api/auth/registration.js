@@ -1,14 +1,8 @@
 const express = require('express')
+const signupController = require('../../../controllers/singupController')
 const router = express.Router()
 
-router.post("/singup", (req, res)=>{
-    res.send({
-        name : "Titu Sarkar",
-        email: "titu17940@gmail.com",
-        phone: "01761110819",
-        password: '123456'
-    })
-})
+router.post("/singup", signupController)
 
 
 module.exports = router
